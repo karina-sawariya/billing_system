@@ -1,0 +1,11 @@
+<h2>Previous Purchases</h2>
+<h3><%= @customer.email %></h3>
+
+<% @bills.each do |bill| %>
+  <ul>
+    <li>
+      <%= link_to "View Bill #{bill.id} (#{bill.created_at.to_date})", bill_path(bill) %>
+    </li>
+  </ul>
+<% end %>
+ 

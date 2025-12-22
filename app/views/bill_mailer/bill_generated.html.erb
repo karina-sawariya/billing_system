@@ -1,0 +1,25 @@
+<h2>Hello <%= @customer.email %>,</h2>
+
+<p>Your bill has been generated successfully for the following items.</p><br>
+<ul>
+  <% @bill.bill_items.each do |item| %>
+    <li>
+      Product Name: <%= item.product.name %>,
+      Product Code: <%= item.product.product_code %>,
+      Quantity: <%= item.quantity %>, 
+      Price: <%= item.price %>, 
+      Tax: <%= item.tax_amount %>, 
+      Total: <%= item.total_price %>
+    </li>
+  <% end %>
+</ul>
+
+<p>
+  <strong>Bill Number:</strong> <%= @bill.id %><br>
+  <strong>Total Amount:</strong> ₹<%= @bill.total_amount %><br>
+  <strong>Paid Amount:</strong> ₹<%= @bill.paid_amount %><br>
+  <strong>Returned Amount:</strong> ₹<%= [@bill.balance_amount.floor,0].max %><br>
+</p>
+
+<p>Thank you for shopping with us.</p>
+

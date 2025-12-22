@@ -1,0 +1,51 @@
+Ruby Version:
+- Ruby 3.2.0
+
+Framework:
+- Ruby on Rails 8.1.1
+
+Database:
+- PostgreSQL
+
+Gems / Libraries:
+- rails
+- pg
+- puma
+- bootsnap
+- propshaft
+- importmap-rails
+- turbo-rails
+- stimulus-rails
+- jbuilder
+- solid_cache
+- solid_queue
+- solid_cable
+
+Mailer:
+- Action Mailer (for sending bill emails)
+
+Frontend:
+- ERB templates
+- Partial rendering for clean views
+- JavaScript for dynamic product fields
+
+Application Functional Requirements:
+- Create bills for customers using email
+- Add multiple products with quantity
+- Calculate tax and total amount per product
+- Round down final bill amount
+- Calculate balance to be returned
+- Manage cash denominations available in the shop
+- Return balance using optimal denominations
+- Update available denomination count after each bill
+- View customer-wise bill history
+- Send bill details to customer via email
+
+System Requirements:
+- Ruby installed
+- Bundler installed
+- Rails installed
+
+Environment:
+- Development environment
+- Tested on Linux (Ubuntu)

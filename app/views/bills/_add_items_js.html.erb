@@ -1,0 +1,16 @@
+<script>
+  function addItem() {
+    var itemsDiv = document.getElementById("items");
+
+    var div = document.createElement("div");
+    div.className = "item-row";
+
+    div.innerHTML =
+      '<label>Product ID</label>' +
+      '<input type="text" name="items[][product_code]" required>' +
+      '<label>Quantity</label>' +
+      '<input type="number" name="items[][quantity]" min="1" required>';
+
+    itemsDiv.appendChild(div);
+  }
+</script>

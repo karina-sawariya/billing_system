@@ -1,0 +1,15 @@
+<h3> Products To Purchase</h3>
+
+<div id="items">
+  <div class="item-row">
+    <label>Product ID</label>
+    <input type="text" name="items[][product_code]" required>
+
+    <label>Quantity</label>
+    <input type="number" name="items[][quantity]" min="1" required>
+  </div>
+</div>
+
+<br>
+
+<button type="button" onclick="addItem()">Add New</button>

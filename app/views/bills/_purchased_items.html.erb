@@ -1,0 +1,29 @@
+<h3>Purchased Items</h3>
+
+<table border="1" cellpadding="5">
+  <tr>
+    <th>Product ID</th>
+    <th>Unit Price</th>
+    <th>Quantity</th>
+    <th>Purchase Price</th>
+    <th>Tax %</th>
+    <th>Tax per Item</th>
+    <th>Total Tax</th>
+    <th>Total Price</th>
+  </tr>
+
+  <% @bill.bill_items.each do |item| %>
+    <tr>
+      <td><%= item.product.product_code %></td>
+      <td>₹<%= item.product.price %></td>
+      <td><%= item.quantity %></td>
+      <td>₹<%= item.product.price * item.quantity %></td>
+      <td><%= item.product.tax_percentage %>%</td>
+      <td>
+        ₹<%= (item.product.price * item.product.tax_percentage) / 100 %>
+      </td>
+      <td>₹<%= item.tax_amount %></td>
+      <td>₹<%= item.total_price %></td>
+    </tr>
+  <% end %>
+</table>

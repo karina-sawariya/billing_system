@@ -1,0 +1,22 @@
+<h3>Cash Available in Shop</h3>
+
+<table border="1" cellpadding="6">
+  <tr>
+    <th>Note</th>
+    <th>Available Count</th>
+  </tr>
+
+<% if @denominations.present? %>
+  <% @denominations.each do |d| %>
+    <tr>
+      <td>₹<%= d.value %></td>
+      <td><%= d.available_count %></td>
+    </tr>
+  <% end %>
+<% else %>
+  <tr>
+    <td colspan="2">No cash available</td>
+  </tr>
+<% end %>
+
+</table>

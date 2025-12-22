@@ -1,0 +1,9 @@
+<div>
+  <label>Customer Email</label><br>
+  <%= text_field_tag :email,nil, required: true %>
+</div><br>
+
+<div>
+  <label>Cash paid by customer</label><br>
+  <%= number_field_tag :paid_amount, required: true,min:10  %>
+</div>

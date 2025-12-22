@@ -1,0 +1,19 @@
+<h2>Cash Available in Shop</h2>
+
+<table border="1" cellpadding="8">
+  <tr>
+    <th>Note</th>
+    <th>Available Count</th>
+  </tr>
+
+  <% @denominations.each do |d| %>
+    <tr>
+      <td>₹<%= d.value %></td>
+      <td><%= d.available_count %></td>
+    </tr>
+  <% end %>
+</table>
+
+<br>
+
+<%= link_to "Generate New Bill", new_bill_path %>

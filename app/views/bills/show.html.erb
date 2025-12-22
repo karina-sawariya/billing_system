@@ -1,0 +1,14 @@
+<h2>Bill Summary</h2>
+
+<p>
+  <strong>Customer Email:</strong>
+  <%= @bill.customer.email %>
+</p><hr>
+
+<%= render "purchased_items" %><hr>
+<%= render "final_bill" %><hr>
+<%= render "return_denominations" %><br>
+
+<%= link_to "Create New Bill", root_path %> |
+<%= link_to "View All Bills of This Customer",
+            customer_bills_path(@bill.customer.id) %>
