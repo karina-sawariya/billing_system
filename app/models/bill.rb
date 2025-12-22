@@ -1,7 +1,7 @@
 class Bill < ApplicationRecord
   belongs_to :customer
-  has_many :bill_items
-  has_many :balance_denominations
+  has_many :bill_items, dependent: :destroy
+  has_many :balance_denominations,dependent: :destroy
 
   def rounded_total
     total_amount.to_f.floor
